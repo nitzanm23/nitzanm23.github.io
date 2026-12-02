@@ -1,20 +1,118 @@
-# nitzanm23.github.io
+<a id="top"></a>
 
-The root of my GitHub Pages projects. It holds one file that matters to search engines and a page that sends visitors to my portfolio.
+<div align="center">
 
-- **`robots.txt`:** Search engines read `robots.txt` only from the root of a host (`https://nitzanm23.github.io/robots.txt`), never from a project folder such as `/tripquest/`. This file allows every page and lists the `sitemap.xml` that each project publishes.
-- **`index.html`:** Redirects `https://nitzanm23.github.io/` to [nm-dev.com](https://nm-dev.com/) and is marked `noindex`.
+  <h1>🌐 nitzanm23.github.io</h1>
 
-Each project is still published from its own repository at `https://nitzanm23.github.io/<repository>/`. This repository does not change those addresses.
+  <h3>The root of my GitHub Pages projects: one robots.txt for search engines and a redirect to my portfolio.</h3>
 
-## Publishing
+  <p>
+    <a href="https://nm-dev.com/">
+      <img src="https://img.shields.io/badge/🌐_Portfolio-Visit-4CAF50?style=for-the-badge" alt="Visit my portfolio" />
+    </a>
+  </p>
 
-1. Create a public repository named exactly `nitzanm23.github.io`.
-2. Push these files to `main`.
-3. In **Settings → Pages**, set **Source** to **Deploy from a branch**, branch `main`, folder `/ (root)`.
+  <p>
+    <img src="https://img.shields.io/badge/HTML5-E34F26?logo=html5&logoColor=white" alt="HTML5" />
+    <img src="https://img.shields.io/badge/Hosted_on-GitHub_Pages-222222?logo=github&logoColor=white" alt="Hosted on GitHub Pages" />
+  </p>
 
-Do not add a custom domain (a `CNAME` file) here: GitHub would then move every project site to that domain as well.
+</div>
 
-## License
+---
 
-[MIT](LICENSE). Copyright (c) 2026 NM Dev (Nitzan Mizrachi).
+## 🎯 Overview
+
+Every project I publish with GitHub Pages lives in its own folder of this address, such as
+`https://nitzanm23.github.io/laser-lab/`. This repository is the address itself, the part before
+those folders.
+
+It exists for one reason: search engines read `robots.txt` only from the root of an address
+(`https://nitzanm23.github.io/robots.txt`), never from a project folder. A `robots.txt` inside a
+project is ignored, so the file has to live here. It allows every page and points search engines
+to the `sitemap.xml` that each project publishes.
+
+The page at the root has nothing of its own to show, so it sends visitors to my portfolio.
+
+## 🧠 Technical Notes
+
+- **One `robots.txt` for every project.** It lists the sitemap of each project, so search engines
+  find all of them from one place.
+- **Sitemaps stay with their projects.** Each project publishes its own `sitemap.xml`, which lists
+  only its own pages and is updated together with them.
+- **A redirect that stays out of search results.** `index.html` sends visitors to nm-dev.com with a
+  `meta refresh` and is marked `noindex`.
+- **Project addresses do not change.** Each project is still published from its own repository.
+
+## 🗂️ Projects
+
+| Project                                                                   | Sitemap                                                                     |
+| ------------------------------------------------------------------------- | --------------------------------------------------------------------------- |
+| [Fantasy Shop](https://nitzanm23.github.io/fantasy-shop/)                 | [sitemap.xml](https://nitzanm23.github.io/fantasy-shop/sitemap.xml)         |
+| [Fantasy Travel](https://nitzanm23.github.io/fantasy-travel/)             | [sitemap.xml](https://nitzanm23.github.io/fantasy-travel/sitemap.xml)       |
+| [Fantasy Music Player](https://nitzanm23.github.io/fantasy-music-player/) | [sitemap.xml](https://nitzanm23.github.io/fantasy-music-player/sitemap.xml) |
+| [Bingo Game](https://nitzanm23.github.io/bingo-game/)                     | [sitemap.xml](https://nitzanm23.github.io/bingo-game/sitemap.xml)           |
+| [Battleship Game](https://nitzanm23.github.io/battleship-game/)           | [sitemap.xml](https://nitzanm23.github.io/battleship-game/sitemap.xml)      |
+| [AdVantage](https://nitzanm23.github.io/advantage/)                       | [sitemap.xml](https://nitzanm23.github.io/advantage/sitemap.xml)            |
+| [Laser Lab](https://nitzanm23.github.io/laser-lab/)                       | [sitemap.xml](https://nitzanm23.github.io/laser-lab/sitemap.xml)            |
+| [Retro Calculator](https://nitzanm23.github.io/retro-calculator/)         | [sitemap.xml](https://nitzanm23.github.io/retro-calculator/sitemap.xml)     |
+| [TripQuest](https://nitzanm23.github.io/tripquest/)                       | [sitemap.xml](https://nitzanm23.github.io/tripquest/sitemap.xml)            |
+
+When I publish a new project, I add its sitemap to `robots.txt` and a row to this table.
+
+## 📁 Project Structure
+
+```text
+nitzanm23.github.io/
+├── index.html    # redirect to nm-dev.com, marked noindex
+├── robots.txt    # rules and sitemaps for every project under this address
+└── docs/         # README branding
+```
+
+## 🚀 Publishing
+
+GitHub Pages publishes this repository from a branch, with no build step:
+**Settings → Pages → Source: Deploy from a branch**, branch `main`, folder `/ (root)`.
+
+> **Note:** This repository has no custom domain (`CNAME`) on purpose. A custom domain here would
+> move every project under this address to that domain too.
+
+## 🙏 Credits & License
+
+My own code is released under the [MIT License](LICENSE).
+
+## 👤 About Me
+
+<div align="center">
+
+  <h3>NM Dev · Nitzan Mizrachi</h3>
+
+  <p>
+    <a href="https://nm-dev.com">
+      <img src="https://img.shields.io/badge/Portfolio-Visit-FF5722?style=for-the-badge&logo=google-chrome&logoColor=white" alt="Visit my portfolio" />
+    </a>
+    <a href="https://www.linkedin.com/in/nitzan-mizrachi/">
+      <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="Connect on LinkedIn" />
+    </a>
+    <a href="mailto:nitzanm23@gmail.com">
+      <img src="https://img.shields.io/badge/Email-Contact-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Contact by email" />
+    </a>
+    <a href="https://github.com/nitzanm23">
+      <img src="https://img.shields.io/badge/GitHub-Profile-181717?style=for-the-badge&logo=github&logoColor=white" alt="View my GitHub profile" />
+    </a>
+  </p>
+
+  <table align="center">
+    <tr>
+      <td align="center">
+        <img src="./docs/branding/ascii-signature.png" alt="NM Dev ASCII signature" width="250" />
+      </td>
+      <td align="center">
+        <img src="./docs/branding/handwritten-signature.png" alt="Nitzan Mizrachi handwritten signature" width="250" />
+      </td>
+    </tr>
+  </table>
+
+  <p><a href="#top">⬆ Back to top</a></p>
+
+</div>
