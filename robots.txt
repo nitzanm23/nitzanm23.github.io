@@ -1,0 +1,17 @@
+# robots.txt for nitzanm23.github.io
+#
+# Search engines read robots.txt only from the root of a host, so this file covers every
+# project published under nitzanm23.github.io. Each project keeps its own sitemap.xml.
+
+User-agent: *
+Allow: /
+
+Sitemap: https://nitzanm23.github.io/fantasy-shop/sitemap.xml
+Sitemap: https://nitzanm23.github.io/fantasy-travel/sitemap.xml
+Sitemap: https://nitzanm23.github.io/fantasy-music-player/sitemap.xml
+Sitemap: https://nitzanm23.github.io/bingo-game/sitemap.xml
+Sitemap: https://nitzanm23.github.io/battleship-game/sitemap.xml
+Sitemap: https://nitzanm23.github.io/advantage/sitemap.xml
+Sitemap: https://nitzanm23.github.io/laser-lab/sitemap.xml
+Sitemap: https://nitzanm23.github.io/retro-calculator/sitemap.xml
+Sitemap: https://nitzanm23.github.io/tripquest/sitemap.xml
