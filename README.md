@@ -34,6 +34,8 @@ to the `sitemap.xml` that each project publishes.
 
 The page at the root has nothing of its own to show, so it sends visitors to my portfolio.
 
+---
+
 ## 🧠 Technical Notes
 
 - **One `robots.txt` for every project.** It lists the sitemap of each project, so search engines
@@ -45,6 +47,8 @@ The page at the root has nothing of its own to show, so it sends visitors to my 
 - **Published as it is.** GitHub Pages runs Jekyll on branch-published sites by default. The
   empty `.nojekyll` file turns that off, so the files are served exactly as committed.
 - **Project addresses do not change.** Each project is still published from its own repository.
+
+---
 
 ## 🗂️ Projects
 
@@ -62,6 +66,8 @@ The page at the root has nothing of its own to show, so it sends visitors to my 
 
 When I publish a new project, I add its sitemap to `robots.txt` and a row to this table.
 
+---
+
 ## 📁 Project Structure
 
 ```text
@@ -72,6 +78,8 @@ nitzanm23.github.io/
 └── docs/         # README branding
 ```
 
+---
+
 ## 🚀 Publishing
 
 GitHub Pages publishes this repository from a branch, with no build step:
@@ -80,9 +88,13 @@ GitHub Pages publishes this repository from a branch, with no build step:
 > **Note:** This repository has no custom domain (`CNAME`) on purpose. A custom domain here would
 > move every project under this address to that domain too.
 
+---
+
 ## 🙏 Credits & License
 
 My own code is released under the [MIT License](LICENSE).
+
+---
 
 ## 👤 About Me
 
