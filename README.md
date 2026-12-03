@@ -42,6 +42,8 @@ The page at the root has nothing of its own to show, so it sends visitors to my 
   only its own pages and is updated together with them.
 - **A redirect that stays out of search results.** `index.html` sends visitors to nm-dev.com with a
   `meta refresh` and is marked `noindex`.
+- **Published as it is.** GitHub Pages runs Jekyll on branch-published sites by default. The
+  empty `.nojekyll` file turns that off, so the files are served exactly as committed.
 - **Project addresses do not change.** Each project is still published from its own repository.
 
 ## 🗂️ Projects
@@ -64,6 +66,7 @@ When I publish a new project, I add its sitemap to `robots.txt` and a row to thi
 
 ```text
 nitzanm23.github.io/
+├── .nojekyll     # publish the files as they are, without a Jekyll build
 ├── index.html    # redirect to nm-dev.com, marked noindex
 ├── robots.txt    # rules and sitemaps for every project under this address
 └── docs/         # README branding
