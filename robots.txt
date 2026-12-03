@@ -15,3 +15,4 @@ Sitemap: https://nitzanm23.github.io/advantage/sitemap.xml
 Sitemap: https://nitzanm23.github.io/laser-lab/sitemap.xml
 Sitemap: https://nitzanm23.github.io/retro-calculator/sitemap.xml
 Sitemap: https://nitzanm23.github.io/tripquest/sitemap.xml
+Sitemap: https://nitzanm23.github.io/storyloom/sitemap.xml
