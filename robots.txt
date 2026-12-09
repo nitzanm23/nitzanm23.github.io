@@ -17,3 +17,4 @@ Sitemap: https://nitzanm23.github.io/retro-calculator/sitemap.xml
 Sitemap: https://nitzanm23.github.io/tripquest/sitemap.xml
 Sitemap: https://nitzanm23.github.io/storyloom/sitemap.xml
 Sitemap: https://nitzanm23.github.io/pinloft/sitemap.xml
+Sitemap: https://nitzanm23.github.io/brasslock/sitemap.xml
