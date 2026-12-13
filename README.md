@@ -62,11 +62,11 @@ The page at the root has nothing of its own to show, so it sends visitors to my 
 | [Fantasy Music Player](https://nitzanm23.github.io/fantasy-music-player/) | [sitemap.xml](https://nitzanm23.github.io/fantasy-music-player/sitemap.xml) |
 | [DabLine](https://nitzanm23.github.io/dabline/)                           | [sitemap.xml](https://nitzanm23.github.io/dabline/sitemap.xml)              |
 | [FogFleet](https://nitzanm23.github.io/fogfleet/)                         | [sitemap.xml](https://nitzanm23.github.io/fogfleet/sitemap.xml)             |
-| [AdVantage](https://nitzanm23.github.io/advantage/)                       | [sitemap.xml](https://nitzanm23.github.io/advantage/sitemap.xml)            |
+| [EchoForm](https://nitzanm23.github.io/echoform/)                         | [sitemap.xml](https://nitzanm23.github.io/echoform/sitemap.xml)             |
 | [BeamWright](https://nitzanm23.github.io/beamwright/)                     | [sitemap.xml](https://nitzanm23.github.io/beamwright/sitemap.xml)           |
 | [Retro Calculator](https://nitzanm23.github.io/retro-calculator/)         | [sitemap.xml](https://nitzanm23.github.io/retro-calculator/sitemap.xml)     |
-| [TripQuest](https://nitzanm23.github.io/tripquest/)                       | [sitemap.xml](https://nitzanm23.github.io/tripquest/sitemap.xml)            |
-| [StoryLoom](https://nitzanm23.github.io/storyloom/)                       | [sitemap.xml](https://nitzanm23.github.io/storyloom/sitemap.xml)            |
+| [WayFold](https://nitzanm23.github.io/wayfold/)                           | [sitemap.xml](https://nitzanm23.github.io/wayfold/sitemap.xml)              |
+| [IsleTale](https://nitzanm23.github.io/isletale/)                         | [sitemap.xml](https://nitzanm23.github.io/isletale/sitemap.xml)             |
 | [PinLoft](https://nitzanm23.github.io/pinloft/)                           | [sitemap.xml](https://nitzanm23.github.io/pinloft/sitemap.xml)              |
 | [BrassLock](https://nitzanm23.github.io/brasslock/)                       | [sitemap.xml](https://nitzanm23.github.io/brasslock/sitemap.xml)            |
 | [HaarLine](https://nitzanm23.github.io/haarline/)                         | [sitemap.xml](https://nitzanm23.github.io/haarline/sitemap.xml)             |
