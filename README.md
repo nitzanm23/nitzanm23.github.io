@@ -69,6 +69,7 @@ The page at the root has nothing of its own to show, so it sends visitors to my 
 | [StoryLoom](https://nitzanm23.github.io/storyloom/)                       | [sitemap.xml](https://nitzanm23.github.io/storyloom/sitemap.xml)            |
 | [PinLoft](https://nitzanm23.github.io/pinloft/)                           | [sitemap.xml](https://nitzanm23.github.io/pinloft/sitemap.xml)              |
 | [BrassLock](https://nitzanm23.github.io/brasslock/)                       | [sitemap.xml](https://nitzanm23.github.io/brasslock/sitemap.xml)            |
+| [HaarLine](https://nitzanm23.github.io/haarline/)                         | [sitemap.xml](https://nitzanm23.github.io/haarline/sitemap.xml)             |
 
 When I publish a new project, I add its sitemap to `robots.txt` and a row to this table.
 
