@@ -24,7 +24,7 @@
 ## 🎯 Overview
 
 Every project I publish with GitHub Pages lives in its own folder of this address, such as
-`https://nitzanm23.github.io/laser-lab/`. This repository is the address itself, the part before
+`https://nitzanm23.github.io/beamwright/`. This repository is the address itself, the part before
 those folders.
 
 It exists for one reason: search engines read `robots.txt` only from the root of an address
@@ -60,10 +60,10 @@ The page at the root has nothing of its own to show, so it sends visitors to my 
 | [Fantasy Shop](https://nitzanm23.github.io/fantasy-shop/)                 | [sitemap.xml](https://nitzanm23.github.io/fantasy-shop/sitemap.xml)         |
 | [Fantasy Travel](https://nitzanm23.github.io/fantasy-travel/)             | [sitemap.xml](https://nitzanm23.github.io/fantasy-travel/sitemap.xml)       |
 | [Fantasy Music Player](https://nitzanm23.github.io/fantasy-music-player/) | [sitemap.xml](https://nitzanm23.github.io/fantasy-music-player/sitemap.xml) |
-| [Bingo Game](https://nitzanm23.github.io/bingo-game/)                     | [sitemap.xml](https://nitzanm23.github.io/bingo-game/sitemap.xml)           |
-| [Battleship Game](https://nitzanm23.github.io/battleship-game/)           | [sitemap.xml](https://nitzanm23.github.io/battleship-game/sitemap.xml)      |
+| [DabLine](https://nitzanm23.github.io/dabline/)                           | [sitemap.xml](https://nitzanm23.github.io/dabline/sitemap.xml)              |
+| [FogFleet](https://nitzanm23.github.io/fogfleet/)                         | [sitemap.xml](https://nitzanm23.github.io/fogfleet/sitemap.xml)             |
 | [AdVantage](https://nitzanm23.github.io/advantage/)                       | [sitemap.xml](https://nitzanm23.github.io/advantage/sitemap.xml)            |
-| [Laser Lab](https://nitzanm23.github.io/laser-lab/)                       | [sitemap.xml](https://nitzanm23.github.io/laser-lab/sitemap.xml)            |
+| [BeamWright](https://nitzanm23.github.io/beamwright/)                     | [sitemap.xml](https://nitzanm23.github.io/beamwright/sitemap.xml)           |
 | [Retro Calculator](https://nitzanm23.github.io/retro-calculator/)         | [sitemap.xml](https://nitzanm23.github.io/retro-calculator/sitemap.xml)     |
 | [TripQuest](https://nitzanm23.github.io/tripquest/)                       | [sitemap.xml](https://nitzanm23.github.io/tripquest/sitemap.xml)            |
 | [StoryLoom](https://nitzanm23.github.io/storyloom/)                       | [sitemap.xml](https://nitzanm23.github.io/storyloom/sitemap.xml)            |
