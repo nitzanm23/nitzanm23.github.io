@@ -6,14 +6,14 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://nitzanm23.github.io/fantasy-shop/sitemap.xml
-Sitemap: https://nitzanm23.github.io/fantasy-travel/sitemap.xml
-Sitemap: https://nitzanm23.github.io/fantasy-music-player/sitemap.xml
+Sitemap: https://nitzanm23.github.io/goodsmith/sitemap.xml
+Sitemap: https://nitzanm23.github.io/farwander/sitemap.xml
+Sitemap: https://nitzanm23.github.io/spinnest/sitemap.xml
 Sitemap: https://nitzanm23.github.io/dabline/sitemap.xml
 Sitemap: https://nitzanm23.github.io/fogfleet/sitemap.xml
 Sitemap: https://nitzanm23.github.io/echoform/sitemap.xml
 Sitemap: https://nitzanm23.github.io/beamwright/sitemap.xml
-Sitemap: https://nitzanm23.github.io/retro-calculator/sitemap.xml
+Sitemap: https://nitzanm23.github.io/nm-79/sitemap.xml
 Sitemap: https://nitzanm23.github.io/wayfold/sitemap.xml
 Sitemap: https://nitzanm23.github.io/isletale/sitemap.xml
 Sitemap: https://nitzanm23.github.io/pinloft/sitemap.xml
