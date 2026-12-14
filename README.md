@@ -55,21 +55,21 @@ The page at the root has nothing of its own to show, so it sends visitors to my 
 
 ## 🗂️ Projects
 
-| Project                                                      | Sitemap                                                           |
-| ------------------------------------------------------------ | ----------------------------------------------------------------- |
-| [GoodSmith](https://nitzanm23.github.io/goodsmith/)          | [sitemap.xml](https://nitzanm23.github.io/goodsmith/sitemap.xml)  |
-| [FarWander](https://nitzanm23.github.io/farwander/)          | [sitemap.xml](https://nitzanm23.github.io/farwander/sitemap.xml)  |
-| [SpinNest](https://nitzanm23.github.io/spinnest/)            | [sitemap.xml](https://nitzanm23.github.io/spinnest/sitemap.xml)   |
-| [DabLine](https://nitzanm23.github.io/dabline/)              | [sitemap.xml](https://nitzanm23.github.io/dabline/sitemap.xml)    |
-| [FogFleet](https://nitzanm23.github.io/fogfleet/)            | [sitemap.xml](https://nitzanm23.github.io/fogfleet/sitemap.xml)   |
-| [EchoForm](https://nitzanm23.github.io/echoform/)            | [sitemap.xml](https://nitzanm23.github.io/echoform/sitemap.xml)   |
-| [BeamWright](https://nitzanm23.github.io/beamwright/)        | [sitemap.xml](https://nitzanm23.github.io/beamwright/sitemap.xml) |
-| [NM-79 Retro Calculator](https://nitzanm23.github.io/nm-79/) | [sitemap.xml](https://nitzanm23.github.io/nm-79/sitemap.xml)      |
-| [WayFold](https://nitzanm23.github.io/wayfold/)              | [sitemap.xml](https://nitzanm23.github.io/wayfold/sitemap.xml)    |
-| [IsleTale](https://nitzanm23.github.io/isletale/)            | [sitemap.xml](https://nitzanm23.github.io/isletale/sitemap.xml)   |
-| [PinLoft](https://nitzanm23.github.io/pinloft/)              | [sitemap.xml](https://nitzanm23.github.io/pinloft/sitemap.xml)    |
-| [BrassLock](https://nitzanm23.github.io/brasslock/)          | [sitemap.xml](https://nitzanm23.github.io/brasslock/sitemap.xml)  |
-| [HaarLine](https://nitzanm23.github.io/haarline/)            | [sitemap.xml](https://nitzanm23.github.io/haarline/sitemap.xml)   |
+| Project                                               | Sitemap                                                           |
+| ----------------------------------------------------- | ----------------------------------------------------------------- |
+| [GoodSmith](https://nitzanm23.github.io/goodsmith/)   | [sitemap.xml](https://nitzanm23.github.io/goodsmith/sitemap.xml)  |
+| [FarWander](https://nitzanm23.github.io/farwander/)   | [sitemap.xml](https://nitzanm23.github.io/farwander/sitemap.xml)  |
+| [SpinNest](https://nitzanm23.github.io/spinnest/)     | [sitemap.xml](https://nitzanm23.github.io/spinnest/sitemap.xml)   |
+| [DabLine](https://nitzanm23.github.io/dabline/)       | [sitemap.xml](https://nitzanm23.github.io/dabline/sitemap.xml)    |
+| [FogFleet](https://nitzanm23.github.io/fogfleet/)     | [sitemap.xml](https://nitzanm23.github.io/fogfleet/sitemap.xml)   |
+| [EchoForm](https://nitzanm23.github.io/echoform/)     | [sitemap.xml](https://nitzanm23.github.io/echoform/sitemap.xml)   |
+| [BeamWright](https://nitzanm23.github.io/beamwright/) | [sitemap.xml](https://nitzanm23.github.io/beamwright/sitemap.xml) |
+| [NM-79](https://nitzanm23.github.io/nm-79/)           | [sitemap.xml](https://nitzanm23.github.io/nm-79/sitemap.xml)      |
+| [WayFold](https://nitzanm23.github.io/wayfold/)       | [sitemap.xml](https://nitzanm23.github.io/wayfold/sitemap.xml)    |
+| [IsleTale](https://nitzanm23.github.io/isletale/)     | [sitemap.xml](https://nitzanm23.github.io/isletale/sitemap.xml)   |
+| [PinLoft](https://nitzanm23.github.io/pinloft/)       | [sitemap.xml](https://nitzanm23.github.io/pinloft/sitemap.xml)    |
+| [BrassLock](https://nitzanm23.github.io/brasslock/)   | [sitemap.xml](https://nitzanm23.github.io/brasslock/sitemap.xml)  |
+| [HaarLine](https://nitzanm23.github.io/haarline/)     | [sitemap.xml](https://nitzanm23.github.io/haarline/sitemap.xml)   |
 
 When I publish a new project, I add its sitemap to `robots.txt` and a row to this table.
 
