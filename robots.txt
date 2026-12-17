@@ -19,3 +19,4 @@ Sitemap: https://nitzanm23.github.io/isletale/sitemap.xml
 Sitemap: https://nitzanm23.github.io/pinloft/sitemap.xml
 Sitemap: https://nitzanm23.github.io/brasslock/sitemap.xml
 Sitemap: https://nitzanm23.github.io/haarline/sitemap.xml
+Sitemap: https://nitzanm23.github.io/masklight/sitemap.xml
